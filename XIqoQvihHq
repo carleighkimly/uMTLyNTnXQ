@@ -1,0 +1,21 @@
+```python
+import random
+
+def generate_random_numbers(n):
+    return [random.randint(1, 100) for _ in range(n)]
+
+random_numbers = generate_random_numbers(10)
+print(random_numbers)
+
+multiply_result = 1
+for num in random_numbers:
+    multiply_result *= num
+
+print("Product of random numbers:", multiply_result)
+
+sorted_numbers = sorted(random_numbers)
+print("Sorted random numbers:", sorted_numbers)
+
+average = sum(random_numbers) / len(random_numbers)
+print("Average of random numbers:", average)
+```
